@@ -31,7 +31,6 @@
 - 🧡 HTML5
 - 💙 CSS3
 - 💛 JavaScript
-- 🌿 Git
 - 🐙 GitHub
 
 ---
@@ -55,12 +54,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kamal-Acharya-15&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kamal-Acharya-15&theme=tokyonight" height="170"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamal-Acharya-15&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
@@ -73,13 +72,11 @@
 
 ## 📫 Connect With Me
 
-📧 Email: your-email@example.com
+📧 Email:acharyak184@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://linkedin.com/in/acharyak182
 
-🌐 Portfolio: https://yourwebsite.com
-
-🐙 GitHub: https://github.com/YOUR_GITHUB_USERNAME
+🐙 GitHub: https://github.com/Kamal-Acharya-15
 
 ---
 
@@ -98,7 +95,7 @@ while(!success)
 
 ### 👀 Profile Views
 
-![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue)
+![](https://komarev.com/ghpvc/?username=Kamal-Acharya-15&color=blue)
 
 ### ⭐ Thanks for visiting my profile!
 
