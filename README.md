@@ -16,6 +16,11 @@
 📚 Always eager to learn new technologies and improve coding skills.
 
 ---
+## 📄 My CV
+
+📥 [Download My CV](./Kamal_Acharya.pdf)
+
+---
 
 ## 🛠️ Programming Languages
 
